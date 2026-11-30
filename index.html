@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio personal: estudiante de Diseño y Desarrollo de Software de 18 años, apasionado por el fútbol y por ayudar a las personas.">
+  <title>Mi Portafolio | Diseño y Desarrollo de Software</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#inicio">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="logo" href="#inicio" aria-label="Inicio">JUAN ORTIZ<span>.</span></a>
+      <button class="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">☰</button>
+      <nav id="navegacion" aria-label="Navegación principal">
+        <a href="#inicio" class="activo" aria-current="location">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contactos">Contacto <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="contenedor hero-grid">
+        <div>
+          <p class="etiqueta"><span class="punto"></span> SOFTWARE · FÚTBOL · AYUDAR A OTROS</p>
+          <h1>Código, fútbol<br>y ganas de<br><em>ayudar.</em></h1>
+          <p class="intro">Tengo 18 años y estudio Diseño y Desarrollo de Software. Disfruto crear proyectos desde la tranquilidad de mi casa, apoyar a los demás y vivir la pasión por el fútbol.</p>
+          <div class="acciones">
+            <a class="boton" href="#galeria">Ver mi galería <span>↗</span></a>
+            <a class="enlace" href="#sobre-mi">Conóceme <span>↓</span></a>
+          </div>
+          <p class="firma">TU NOMBRE AQUÍ <span>Estudiante de Diseño y Desarrollo de Software · 18 años</span></p>
+        </div>
+        <div class="retrato">
+          <span class="orbita" aria-hidden="true"></span>
+          <div class="codigo" aria-hidden="true">&lt;software /&gt;</div>
+          <img src="img/perfil.jpg" alt="Retrato personal estudiando software en casa" width="500" height="570">
+          <div class="tarjeta-flotante">
+            <span aria-hidden="true">✦</span>
+            <div>Tranquilo y enfocado<small>Prefiero crear desde casa que salir a pasear.</small></div>
+          </div>
+          <span class="vertical" aria-hidden="true">DISEÑAR · PROGRAMAR · AYUDAR</span>
+        </div>
+      </div>
+      <div class="cinta">
+        <div class="contenedor">
+          DISEÑO DE SOFTWARE <span>✦</span> DESARROLLO WEB <span>✦</span> FÚTBOL <span>✦</span> AYUDA A LOS DEMÁS
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="seccion">
+      <div class="contenedor">
+        <div class="encabezado">
+          <p class="etiqueta">01 / SOBRE MÍ</p>
+          <h2>Creo desde casa.<br><span>Ayudo con tecnología.</span></h2>
+        </div>
+        <div class="sobre-grid">
+          <p class="texto-grande">No necesito salir mucho para pasarla bien: un buen proyecto, código limpio y un partido de fútbol bastan.</p>
+          <div>
+            <p>A mis 18 años estoy enfocado en mi carrera de <strong>Diseño y Desarrollo de Software</strong>. Me gusta entender cómo funcionan las aplicaciones por dentro y diseñar interfaces claras que realmente sirvan a la gente.</p>
+            <p>Soy una persona tranquila que prefiere la calma de casa antes que salir a pasear, pero siempre tengo tiempo para jugar o ver fútbol y, sobre todo, para ayudar a quien necesite una mano.</p>
+            <a class="enlace" href="#contactos">¿En qué puedo ayudarte? ↗</a>
+          </div>
+        </div>
+        <div class="especialidades">
+          <article>
+            <span>01</span>
+            <h3>Diseño y Software</h3>
+            <p>Aprendo a diseñar interfaces y programar soluciones digitales útiles y bien pensadas.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Pasión por el fútbol</h3>
+            <p>Mi deporte favorito: me enseña disciplina, estrategia y el valor del trabajo en equipo.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Ayudar a otros</h3>
+            <p>Me motiva compartir lo que sé y apoyar a compañeros, amigos o familia cuando lo necesitan.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Ritmo tranquilo</h3>
+            <p>Disfruto estar en casa: es mi espacio ideal para concentrarme, practicar código y descansar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="seccion galeria">
+      <div class="contenedor">
+        <div class="encabezado">
+          <p class="etiqueta">02 / GALERÍA</p>
+          <h2>Un vistazo a lo que<br><span>me define.</span></h2>
+          <p>Explora mis intereses y mi día a día. Haz clic en cualquier imagen para ampliarla.</p>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar galería">
+          <button class="seleccionado" data-filtro="todos" aria-pressed="true">Todo</button>
+          <button data-filtro="software" aria-pressed="false">Software</button>
+          <button data-filtro="futbol" aria-pressed="false">Fútbol</button>
+          <button data-filtro="personal" aria-pressed="false">Personal</button>
+        </div>
+        <div class="cuadricula">
+          <button class="obra" data-categoria="software" data-titulo="Diseño y Desarrollo de Software">
+            <span class="imagen"><img src="img/software.jpg" alt="Espacio de diseño y desarrollo de software" loading="lazy"></span>
+            <span class="obra-info">
+              <span><small>CARRERA Y VOCACIÓN</small><strong>Diseño y Desarrollo de Software</strong></span>
+              <span class="flecha">↗</span>
+            </span>
+          </button>
+          <button class="obra" data-categoria="futbol" data-titulo="Pasión por el fútbol">
+            <span class="imagen"><img src="img/futbol.jpg" alt="Balón de fútbol en cancha iluminada" loading="lazy"></span>
+            <span class="obra-info">
+              <span><small>DEPORTE FAVORITO</small><strong>Pasión por el fútbol</strong></span>
+              <span class="flecha">↗</span>
+            </span>
+          </button>
+          <button class="obra" data-categoria="personal" data-titulo="Ayudar a las personas">
+            <span class="imagen"><img src="img/ayuda.jpg" alt="Ayudando y colaborando con otras personas" loading="lazy"></span>
+            <span class="obra-info">
+              <span><small>PROPÓSITO</small><strong>Ayudar a las personas</strong></span>
+              <span class="flecha">↗</span>
+            </span>
+          </button>
+          <button class="obra" data-categoria="personal" data-titulo="Enfoque y tranquilidad en casa">
+            <span class="imagen"><img src="img/hogar.jpg" alt="Espacio tranquilo en casa para estudiar y programar" loading="lazy"></span>
+            <span class="obra-info">
+              <span><small>MI RITMO</small><strong>Enfoque y tranquilidad en casa</strong></span>
+              <span class="flecha">↗</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contactos" class="seccion contacto">
+      <div class="contenedor contacto-grid">
+        <div>
+          <p class="etiqueta">03 / CONTACTO</p>
+          <h2>¿Necesitas una mano?<br>Empecemos con un<br><em>hola.</em></h2>
+          <p>Si tienes un proyecto de software, una duda de programación o simplemente quieres hablar de fútbol, escríbeme.</p>
+          <a class="web" href="https://github.com/" target="_blank" rel="noopener noreferrer">Visitar mi perfil de GitHub ↗</a>
+          <p class="nota">El formulario es demostrativo: valida los datos y muestra una confirmación local sin enviar correos reales.</p>
+        </div>
+        <form id="formulario">
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" autocomplete="name" placeholder="¿Cómo te llamas?" required minlength="2" maxlength="100">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" autocomplete="email" placeholder="tu@correo.com" required maxlength="150">
+          <label for="tema">Motivo del mensaje</label>
+          <select id="tema" name="tema" required>
+            <option value="">Selecciona una opción</option>
+            <option>Ayuda con software o diseño</option>
+            <option>Proyecto colaborativo</option>
+            <option>Hablar de fútbol</option>
+            <option>Otro mensaje</option>
+          </select>
+          <label for="mensaje">Tu mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame en qué puedo ayudarte…" required minlength="10" maxlength="2000"></textarea>
+          <button class="boton" type="submit">Validar mensaje <span>↗</span></button>
+          <p id="estado" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <a class="logo" href="#inicio">JUAN ORTIZ<span>.</span></a>
+      <p>© <span id="anio">2026</span> JUAN. Diseño y Desarrollo de Software.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="visor" aria-labelledby="titulo-visor">
+    <button id="cerrar-visor" aria-label="Cerrar imagen">✕</button>
+    <img id="imagen-visor" src="img/software.jpg" alt="">
+    <h3 id="titulo-visor"></h3>
+  </dialog>
+</body>
+</html>
